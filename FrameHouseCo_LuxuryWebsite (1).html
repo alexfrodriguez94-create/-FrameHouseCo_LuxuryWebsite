@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FrameHouseCo - Luxury Photography Studio</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #faf9f7;
+      color: #2b2b2b;
+    }
+    header {
+      text-align: center;
+      padding: 3rem 1rem;
+      background-color: #fff;
+      border-bottom: 3px solid #c5a253;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      color: #111;
+    }
+    header p {
+      color: #666;
+      font-size: 1.1rem;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #fff;
+      border-bottom: 1px solid #e6e6e6;
+    }
+    nav a {
+      text-decoration: none;
+      color: #2b2b2b;
+      padding: 1rem 1.5rem;
+      text-transform: uppercase;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #c5a253;
+    }
+    section {
+      max-width: 1000px;
+      margin: 3rem auto;
+      background-color: #fff;
+      padding: 3rem 2rem;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    h2 {
+      border-bottom: 2px solid #c5a253;
+      display: inline-block;
+      padding-bottom: 0.4rem;
+      color: #111;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin-top: 1rem;
+    }
+    ul {
+      line-height: 1.8;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      max-width: 500px;
+      margin: 2rem auto;
+    }
+    form input, form textarea {
+      padding: 0.8rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    form button {
+      background-color: #c5a253;
+      color: white;
+      border: none;
+      padding: 0.8rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background-color 0.3s;
+    }
+    form button:hover {
+      background-color: #ad8a3d;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background-color: #fff;
+      border-top: 3px solid #c5a253;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>FrameHouseCo</h1>
+    <p>Luxury photography capturing timeless elegance</p>
+  </header>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#packages">Packages</a>
+    <a href="#booking">Booking</a>
+    <a href="#team">Team</a>
+    <a href="#blog">Blog</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome to FrameHouseCo</h2>
+    <p>FrameHouseCo is a high-end photography studio specializing in elegant portraiture, luxury events, and artistic commercial imagery. We create timeless photographs that define sophistication and emotion.</p>
+    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f" alt="Luxury Camera Lens" />
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Founded with a passion for fine-art photography, FrameHouseCo blends creativity, precision, and elegance to craft visual stories for discerning clients. Our philosophy focuses on artistry and luxury in every frame we capture.</p>
+    <img src="https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0" alt="Photographer shooting luxury scene" />
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Luxury Portrait Sessions</li>
+      <li>Destination Wedding Photography</li>
+      <li>Editorial and Fashion Photography</li>
+      <li>Commercial Brand Shoots</li>
+    </ul>
+    <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde" alt="Luxury photography lighting" />
+  </section>
+
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <p>Explore a selection of our work reflecting our commitment to artistry and premium aesthetics.</p>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e" alt="Elegant Portrait" />
+      <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9" alt="Luxury Event" />
+      <img src="https://images.unsplash.com/photo-1519183071298-a2962eade49d" alt="High-End Product Shoot" />
+      <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f" alt="Fashion Photography" />
+    </div>
+  </section>
+
+  <section id="packages">
+    <h2>Photography Packages</h2>
+    <ul>
+      <li><strong>Classic:</strong> 1-hour session, 10 retouched images.</li>
+      <li><strong>Signature:</strong> 3-hour session, 30 retouched images, private gallery.</li>
+      <li><strong>Elite:</strong> Full-day coverage, 100+ retouched images, luxury album.</li>
+    </ul>
+    <img src="https://images.unsplash.com/photo-1500048993953-d23a436266cf" alt="Luxury photography setup" />
+  </section>
+
+  <section id="booking">
+    <h2>Book a Session</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <input type="date" required>
+      <textarea rows="4" placeholder="Tell us about your vision..."></textarea>
+      <button type="submit">Submit Booking</button>
+    </form>
+  </section>
+
+  <section id="team">
+    <h2>Meet Our Team</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d" alt="Lead Photographer" />
+      <img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39" alt="Creative Director" />
+    </div>
+    <p>Our elite team of photographers, editors, and stylists bring world-class expertise and artistic flair to every project.</p>
+  </section>
+
+  <section id="blog">
+    <h2>From Our Blog</h2>
+    <p>Insights and inspirations from the world of luxury photography and design.</p>
+    <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce" alt="Blog luxury workspace" />
+  </section>
+
+  <section id="faq">
+    <h2>FAQ</h2>
+    <p><strong>Do you travel internationally?</strong> Yes, our team offers destination photography services worldwide.</p>
+    <p><strong>When will I receive my photos?</strong> Delivery is typically within 10 business days, depending on package selection.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>We’d love to collaborate on your next project. Get in touch below.</p>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="4" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 FrameHouseCo. Crafted with elegance.</p>
+  </footer>
+</body>
+</html>
